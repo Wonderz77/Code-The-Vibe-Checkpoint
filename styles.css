@@ -1,0 +1,107 @@
+/* -------------------
+   Theme Variables
+   ------------------- */
+:root {
+  --bg-color: #f5f5f5;       /* Light mode background */
+  --text-color: #222;        /* Light mode text */
+  --card-bg: #fff;           /* Card background */
+  --card-shadow: rgba(0,0,0,0.1); /* Card shadow color */
+}
+
+/* Dark mode overrides */
+body.dark {
+  --bg-color: #1a1a1a;
+  --text-color: #eee;
+  --card-bg: #2c2c2c;
+  --card-shadow: rgba(0,0,0,0.5);
+}
+
+/* -------------------
+   Global Styles
+   ------------------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Container for the cards */
+.container {
+  max-width: 1000px;
+  margin: 50px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+/* Featured product banner inside container */
+.featured {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.featured img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px var(--card-shadow);
+}
+
+/* -------------------
+   Card Styles
+   ------------------- */
+.card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px var(--card-shadow);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s, opacity 0.8s;
+  opacity: 0;               /* Start transparent for fade-in */
+  animation: fadeIn 1s forwards; /* Fade-in animation */
+}
+
+/* Hover effect: lift card slightly */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 12px var(--card-shadow);
+}
+
+/* Card images */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: var(--card-bg);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px var(--card-shadow);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Fade-in keyframes */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Text styles */
+h2 {
+  margin: 10px 0;
+}
+p {
+  font-size: 14px;
+}

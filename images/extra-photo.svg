@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <defs>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#a18cd1"/>
+      <stop offset="100%" stop-color="#fbc2eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="200" fill="url(#g2)" rx="10"/>
+  <g fill="#111" font-family="Arial, sans-serif" font-size="20">
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle">Extra Photo</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ff9a9e"/>
+      <stop offset="100%" stop-color="#fad0c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" fill="url(#g1)" rx="12"/>
+  <g fill="#222" font-family="Arial, sans-serif" font-size="36">
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle">Featured Product</text>
+  </g>
+</svg>
